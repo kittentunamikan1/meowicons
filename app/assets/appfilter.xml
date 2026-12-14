@@ -24701,4 +24701,24 @@
   <item component="ComponentInfo{kr.co.hkfire.cyber/kr.co.hkfire.cyber.activity.IntroActivity}" drawable="heungkuk_fire" name="흥국화재 ~~ Heungkuk Fire" />
   <item component="ComponentInfo{com.nttdocomo.android.dmenu2/com.nttdocomo.android.docomo_market.ui.StartupActivity}" drawable="d_menu" name="ｄメニュー ~~ d menu" />
   <item component="ComponentInfo{space.takashima.keypo/org.mozc.android.inputmethod.japanese.LauncherActivity}" drawable="generic_keyboard" name="ﾀｸﾄ ｷｰﾎﾞｰﾄﾞ ~~ Takt keyboard" />
+  <item component="ComponentInfo{app.aemu.plus/app.aemu.ui.MainActivity}" drawable="aemulator_plus" name="AEmulator Plus" />
+  <item component="ComponentInfo{com.lerist.andvm/a.i.b}" drawable="andvm" name="AndVM" />
+  <item component="ComponentInfo{com.UnityUserco.EscapeHauntedHouseOnline/com.unity3d.player.UnityPlayerActivity}" drawable="cursed_house_multiplayer_gmm" name="Cursed house Multiplayer(GMM)" />
+  <item component="ComponentInfo{com.xjs.ehviewer/com.hippo.ehviewer.ui.splash.SplashActivity}" drawable="ehviewer" name="EhViewer" />
+  <item component="ComponentInfo{io.github.xororz.localdream/io.github.xororz.localdream.MainActivity}" drawable="local_dream" name="Local Dream" />
+  <item component="ComponentInfo{com.ai.assistance.operit/com.ai.assistance.operit.ui.main.MainActivity}" drawable="operit_ai" name="Operit AI" />
+  <item component="ComponentInfo{com.qianxi.simlet/com.qianxi.simlet.SimletActivity}" drawable="simlet" name="Simlet" />
+  <item component="ComponentInfo{com.termux/com.termux.zerocore.guide.TermuxGuideActivity}" drawable="zerotermux" name="ZeroTermux" />
+  <item component="ComponentInfo{com.picacg.picacomic/com.picacg.picacomic.MainActivity_Default}" drawable="picacg" name="picacg" />
+  <item component="ComponentInfo{com.nowcasting.activity/com.nowcasting.activity.SplashActivity}" drawable="caiyun_weather" name="彩云天气" />
+    <item component="ComponentInfo{me.rerere.rikkahub/me.rerere.rikkahub.RouteActivity}" drawable="rikkahub" name="RikkaHub" />
+  <item component="ComponentInfo{com.app4joy.mapmaker/com.app4joy.mapmaker.MapListActivity}" drawable="apius_map" name="A+ 世界地图编辑器" />
+  <item component="ComponentInfo{com.whidev.mapchart/com.whidev.mapchart.MainActivity}" drawable="mapchart" name="MapChart" />
+  <item component="ComponentInfo{com.eyefilter.nightmode.bluelightfilter/com.eyefilter.nightmode.bluelightfilter.ui.WelcomeActivity}" drawable="eyefilter_bluelight" name="护眼助手" />
+  <item component="ComponentInfo{ahf.dummynation/ahf.dummynation.AndroidLauncher}" drawable="dummynation" name="Dummynation" />
+  <item component="ComponentInfo{com.a7m3p9xv.t6qk2z8.app/com.a7m3p9xv.t6qk2z8.app.MainActivity}" drawable="jmcomic3" name="JMComic3" />
+  <item component="ComponentInfo{app.mtool.mtoolmobile/app.mtool.mtoolmobile.StartActivity}" drawable="mtool" name="MTool" />
+  <item component="ComponentInfo{com.maimemo.android.momo/com.maimemo.android.momo.ui.SplashActivity}" drawable="maimemo_momo" name="墨墨背单词" />
+  <item component="ComponentInfo{com.arcnova.official/com.limelight.MainActivity}" drawable="arcnovaa" name="弧星云电脑" />
+  <item component="ComponentInfo{com.limelight.guozhenyun/com.limelight.moonlight.MainActivity}" drawable="guozhenyun" name="果真云电脑" />
 </resources>
