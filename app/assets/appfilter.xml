@@ -24711,8 +24711,8 @@
   <item component="ComponentInfo{com.termux/com.termux.zerocore.guide.TermuxGuideActivity}" drawable="zerotermux" name="ZeroTermux" />
   <item component="ComponentInfo{com.picacg.picacomic/com.picacg.picacomic.MainActivity_Default}" drawable="picacg" name="picacg" />
   <item component="ComponentInfo{com.nowcasting.activity/com.nowcasting.activity.SplashActivity}" drawable="caiyun_weather" name="彩云天气" />
-    <item component="ComponentInfo{me.rerere.rikkahub/me.rerere.rikkahub.RouteActivity}" drawable="rikkahub" name="RikkaHub" />
-  <item component="ComponentInfo{com.app4joy.mapmaker/com.app4joy.mapmaker.MapListActivity}" drawable="apius_map" name="A+ 世界地图编辑器" />
+ <item component="ComponentInfo{me.rerere.rikkahub/me.rerere.rikkahub.RouteActivity}" drawable="rikkahub" name="RikkaHub" />
+ <item component="ComponentInfo{com.app4joy.mapmaker/com.app4joy.mapmaker.MapListActivity}" drawable="apius_map" name="A+ 世界地图编辑器" />
   <item component="ComponentInfo{com.whidev.mapchart/com.whidev.mapchart.MainActivity}" drawable="mapchart" name="MapChart" />
   <item component="ComponentInfo{com.eyefilter.nightmode.bluelightfilter/com.eyefilter.nightmode.bluelightfilter.ui.WelcomeActivity}" drawable="eyefilter_bluelight" name="护眼助手" />
   <item component="ComponentInfo{ahf.dummynation/ahf.dummynation.AndroidLauncher}" drawable="dummynation" name="Dummynation" />
